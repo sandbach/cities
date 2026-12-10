@@ -7,11 +7,12 @@ body {
     font-size: x-large;
     grid-row-gap: 1em;
     font-family: sans;
+    margin: 0;
 }
 #answer-buttons {
     display: grid;
-    min-width: 20em;
-    max-width: 100%;
+    width: 80vw;
+    max-width: 40rem;
     grid-template-columns: 1fr 1fr 1fr;
     grid-column-gap: 1em;
     & button {
@@ -61,6 +62,6 @@ body {
 }
 @media screen and (width < 60rem) {
     #myDiv {
-        width: 100%;
+        width: 100vw;
     }
 }
