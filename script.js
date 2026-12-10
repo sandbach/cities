@@ -16,11 +16,14 @@ function cityString(cityKey) {
     const name = data["city"];
     const region = data["admin_name"];
     const country = data["country"];
-    const lines = [
+    let lines = [
         `<span class="city">${name}</span>, `,
         `<span class="region">${region}</span>, `,
         `<span class="country">${country}</span>`,
     ];
+    if (!region || name == region) {
+        lines.splice(1, 1);
+    }
     return lines.join("");
 }
 
