@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <link href="style.css?rnd=5" rel="stylesheet" />
+    <script
+      src="https://cdn.plot.ly/plotly-4.3.1.min.js"
+      charset="utf-8"
+    ></script>
+    <script src="citydata.js" charset="utf-8"></script>
+  </head>
+  <body>
+    <div id="question">
+      Which marker is
+      <div id="city-name"></div>
+    </div>
+    <div id="myDiv"></div>
+    <div id="answer-buttons">
+      <button id="cyanButton"></button><button id="magentaButton"></button
+      ><button id="yellowButton"></button>
+    </div>
+    <div id="answer"></div>
+    <!-- <div id="options"> -->
+    <div class="options"><button id="new-round">New city</button></div>
+    <div class="options">
+      Difficulty:
+      <select id="difficulty">
+        <option value="1">Easy</option>
+        <option value="2">Medium</option>
+        <option value="3">Hard</option>
+      </select>
+    </div>
+    <!-- </div> -->
+  </body>
+  <script src="script.js" charset="utf-8"></script>
+</html>

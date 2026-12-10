@@ -1,0 +1,66 @@
+body {
+    /* display: flex; */
+    /* flex-direction: column; */
+    /* justify-content: center; */
+    display: grid;
+    place-items: center;
+    font-size: x-large;
+    grid-row-gap: 1em;
+    font-family: sans;
+}
+#answer-buttons {
+    display: grid;
+    min-width: 20em;
+    max-width: 100%;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-column-gap: 1em;
+    & button {
+        width: 100%;
+        height: 5em;
+    }
+}
+#cyanButton {
+    background-color: cyan;
+}
+#magentaButton {
+    background-color: magenta;
+}
+#yellowButton {
+    background-color: yellow;
+}
+.place-name {
+    font-size: larger;
+}
+.city,
+.region,
+.country {
+    font-weight: bold;
+}
+#question,
+#answer {
+    display: grid;
+    place-items: center;
+}
+.maplibregl-ctrl-bottom-right {
+    display: none;
+}
+.options {
+    & select,
+    & button {
+        font-size: inherit;
+    }
+}
+.result {
+    font-size: larger;
+    font-weight: bold;
+}
+@media screen and (width >= 60rem) {
+    #myDiv {
+        width: 60rem;
+    }
+}
+@media screen and (width < 60rem) {
+    #myDiv {
+        width: 100%;
+    }
+}
