@@ -15,7 +15,7 @@ function cityString(cityKey) {
     const data = cityData[cityKey]["data"];
     const name = data["city"];
     const region = data["admin_name"];
-    const country = data["country"];
+    const country = countryData[data["iso2"]];
     let lines = [
         `<span class="city">${name}</span>, `,
         `<span class="region">${region}</span>, `,
@@ -39,7 +39,6 @@ function reveal(isCorrect, city, mapData) {
         answerDiv.innerHTML = `<span class="result">Incorrect :(</span><br><span>That is ${cityString(
             city
         )}.</span>`;
-        console.log("incorrect");
     }
     const layout = {
         map: {
@@ -116,44 +115,6 @@ function initialize() {
         displayModeBar: false,
         responsive: true,
     });
-}
-
-function drawPoints() {
-    const cityKey = randomCity(3);
-    console.log(cityKey);
-    const city = cityData[cityKey];
-    let lats = [city["data"]["lat"]];
-    let lons = [city["data"]["lng"]];
-    city["nearest"].forEach(function (key) {
-        const nearby = cityData[key];
-        lats.push(nearby["data"]["lat"]);
-        lons.push(nearby["data"]["lng"]);
-    });
-    // const colors = ["cyan", "magenta", "yellow"];
-    const data = [
-        {
-            type: "scattermap",
-            lat: lats,
-            lon: lons,
-            mode: "markers",
-            marker: {
-                size: 14,
-                // color: colors,
-            },
-        },
-    ];
-    const layout = {
-        map: {
-            style: "satellite",
-        },
-        margin: {
-            t: 0,
-            b: 0,
-            r: 0,
-            l: 0,
-        },
-    };
-    Plotly.newPlot("myDiv", data, layout, { displayModeBar: false });
 }
 
 const newButton = document.getElementById("new-round");
