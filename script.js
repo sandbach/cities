@@ -11,12 +11,6 @@ function randomCity(difficulty) {
     return majorCities[index];
 }
 
-// function geoCenter(lats, lons) {
-//     let center_lat = (Math.max(...lats) + Math.min(...lats)) / 2;
-//     let center_lon = (Math.max(...lons) + Math.min(...lons)) / 2;
-//     return [center_lat, center_lon];
-// }
-
 function cityString(cityKey) {
     const data = cityData[cityKey]["data"];
     const name = data["city"];
