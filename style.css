@@ -60,7 +60,7 @@ body {
 #myDiv {
     display: grid;
     place-items: center;
-    height: 50vh;
+    height: 30vh;
 }
 @media screen and (width >= 60rem) {
     #myDiv {
